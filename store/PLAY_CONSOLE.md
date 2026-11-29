@@ -78,3 +78,9 @@ Answer the IARC questionnaire honestly:
 2. Policy describes account data, health-style logs, photos, notifications, and deletion.
 3. Creating an account requires agreeing to Terms and Privacy Policy and being 18+.
 4. Delete account actually removes the Firebase user and stored records.
+
+## Store icon (Misleading Claims fix)
+
+Upload `store/play-store-icon-512.png` as the app icon in Main store listing (and every translated/custom listing).
+It is exported from `assets/icon.png`, the same artwork the installed launcher icon uses, so they match exactly.
+Keep the store listing title exactly `DailyMe` (no space) to match the launcher label.
